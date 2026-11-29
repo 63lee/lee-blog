@@ -594,6 +594,11 @@
       "keyword": "회의에서 반대 의견을 말하는 문장",
       "date": "2026-11-27",
       "track": "evergreen"
+    },
+    {
+      "keyword": "보고서 숫자 틀렸을 때 수습하는 순서",
+      "date": "2026-11-29",
+      "track": "evergreen"
     }
   ]
 }
