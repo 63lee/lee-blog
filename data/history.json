@@ -619,6 +619,11 @@
       "keyword": "팀 이동 요청을 꺼낼 때 말하는 순서",
       "date": "2026-12-06",
       "track": "evergreen"
+    },
+    {
+      "keyword": "평가 면담에서 내 성과를 숫자로 말하는 법",
+      "date": "2026-12-07",
+      "track": "evergreen"
     }
   ]
 }
