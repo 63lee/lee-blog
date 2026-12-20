@@ -654,6 +654,11 @@
       "keyword": "퇴직금 지급 기한 14일과 늦어질 때 이자",
       "date": "2026-12-18",
       "track": "evergreen"
+    },
+    {
+      "keyword": "계약직 2년 넘으면 정규직이 되는가",
+      "date": "2026-12-20",
+      "track": "evergreen"
     }
   ]
 }
